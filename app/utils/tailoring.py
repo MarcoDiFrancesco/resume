@@ -153,6 +153,8 @@ def tailoring_pdf_preview():
         unsafe_allow_html=True,
     )
 
+    st.button("🔄 Refresh files", type="primary", use_container_width=True)
+
     col_resume, col_cover = st.columns(2)
 
     with col_resume:

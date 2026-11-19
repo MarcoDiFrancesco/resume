@@ -25,8 +25,9 @@ Use this skill to tailor `latex/coverletter.tex` for a target job posting by dyn
 ## 2. Style & Tone Guidelines (per `AGENTS.md`)
 
 - **Tone**: Modest, concise, factual, and authentic.
-- **Language**: Keep wordings technical and concrete. Use direct, active verbs describing systems, implementations, and tools. Avoid vague, qualitative, or fancy descriptors (e.g., do not use words like *"solid"*, *"deep"*, *"strong"*, *"exceptional"*).
-- **No Fluff or Corporate Buzzwords**: Avoid empty corporate buzzwords and superlative hype (e.g., avoid *"driving"*, *"leveraging"*, *"seamless"*, *"best"*, *"cutting-edge"*, *"incredibly"*, *"unbelievable"*).
+- **Language & Technical Explanation Style**: Write like a computer scientist. Keep wordings technical, factual, and concrete, describing systems, implementations, and tools. Avoid vague, qualitative, or fancy descriptors and adjectives (e.g., do not use words like *"complex"*, *"challenging"*, *"large-scale"*, *"significant"*, *"hands-on"*, *"solid"*, *"deep"*, *"strong"*, *"exceptional"*).
+- **No Parenthetical Keywords or Acronyms**: Never place acronyms or keywords inside parentheses (e.g., avoid `(OCI)`, `(OKE)`, `(CKAD)`). Write clean, unparenthesized terms.
+- **No Fluff or Corporate Buzzwords**: Avoid empty corporate buzzwords, agile jargon, and superlative hype (e.g., avoid *"squad"*, *"pod"*, *"tribe"*, *"building blocks"*, *"driving"*, *"leveraging"*, *"seamless"*, *"best"*, *"cutting-edge"*, *"incredibly"*, *"unbelievable"*). Even if the target job description uses organizational or agile buzzwords, never mirror them—translate them into concrete engineering equivalents (e.g., write *"engineering team"*, *"software components"*, or *"services"*). Keep focus firmly on tech-stack interests (e.g., Kubernetes, Linux, distributed systems, databases).
 - **Vocabulary Level & Phrasing**:
   - Keep the exact same difficulty and wording style already established in `latex/coverletter.tex`.
   - As a non-native English speaker, use plain, straightforward, and technical phrasing rather than complex or elevated idioms (e.g., use *"interested in"* instead of *"drawn to"*).
@@ -50,10 +51,10 @@ Modify the body sections inside `\begin{cvletter} ... \end{cvletter}` in `latex/
 ### `\lettersection{Why <Company Name>?}`
 - Replace any placeholders in the section title and body with the target company's name.
 - **Human & Specific Motivation**:
-  - Never write generic buzzword recaps of the company's marketing copy (e.g., avoid *"I am drawn to [Company] because of your focus on building production AI applications, agentic workflows, and enterprise automation"*).
-  - Instead, identify **1 or 2 very specific, concrete technical aspects, problems, or product mechanisms** from the job description that connect directly to your own hands-on experience and genuine curiosity (e.g., how the company handles a specific data reliability challenge, scales an internal tool, or structures model deployments).
+  - Never write generic buzzword recaps of the company's marketing copy, and do not mention specific proprietary product names. Focus on the underlying engineering problems, infrastructure, or technical mechanisms.
+  - Instead, identify **1 or 2 very specific, concrete technical aspects, problems, or product mechanisms** from the job description that connect directly to your own technical background and genuine curiosity (e.g., distributed state consistency, cluster architecture, storage and database workloads, deployment automation).
   - Use simple, human phrasing like *"I am interested in [Company] because..."* or *"I am curious about how [Company]..."* (never *"I am drawn to"*).
-  - Maintain the authentic transition motivation: moving from larger corporations to a smaller, more focused team where adoption of new technologies is faster and cycles from development to production are shorter.
+  - Maintain the authentic transition motivation: moving from larger corporations to a smaller, more focused engineering team where adoption of new technologies is faster and cycles from development to production are shorter. Do not mirror corporate or agile buzzwords from the posting (such as *"squad"*).
 
 ### `\lettersection{Why Me?}`
 - Focus on depth over breadth: identify the single most critical challenge or requirement from the job description.
@@ -68,4 +69,9 @@ Modify the body sections inside `\begin{cvletter} ... \end{cvletter}` in `latex/
 - Use the `edit` tool to update `latex/coverletter.tex`.
 - Keep changes clean, concise, and syntactically valid LaTeX.
 - **Do not execute any git commands** (e.g., `git diff`, `git status`, `git commit`, `git reset`, `git checkout`).
-- **Do not run ad-hoc verification scripts or compile LaTeX** after modifying files unless explicitly requested by the user.
+- **Do not run ad-hoc verification scripts** after modifying files.
+- After modifying `latex/coverletter.tex`, compile the cover letter from `latex/` using:
+  ```bash
+  lualatex -output-directory=build -interaction=nonstopmode coverletter.tex
+  ```
+  This outputs the PDF to `latex/build/coverletter.pdf`.
