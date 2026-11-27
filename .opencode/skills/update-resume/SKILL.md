@@ -1,6 +1,6 @@
 ---
 name: Update Resume
-description: Tailor the LaTeX resume sections (latex/cv/1-summary.tex, latex/cv/4-technologies.tex, latex/cv/5-keywords.tex, and latex/header.tex) to match any job description by dynamically pulling skills from the CV, honoring highlighted keywords, and following AGENTS.md.
+description: Tailor the LaTeX resume sections (latex/cv/1-summary.tex, latex/cv/4-technologies.tex, latex/cv/5-keywords.tex, and latex/header.tex) to match any job description by dynamically pulling skills from the CV and following AGENTS.md.
 ---
 
 # Update Resume Skill
@@ -13,13 +13,13 @@ Use this skill to tailor the LaTeX resume for a target job posting by updating f
 
 1. **Target Job Description**:
    - Located in `app/data/JOB_DESCRIPTION.md` or provided in the prompt.
-   - Key attributes: Company name, job title, tech stack requirements, and keywords highlighted in ***bold italic***.
+   - Key attributes: Company name, job title, and tech stack requirements.
 2. **Resume Files (Source of Truth)**:
    - Work experience: `latex/cv/2-work.tex`
    - Education: `latex/cv/3-education.tex`
    - Projects: `latex/cv/6-projects.tex`
    - Header & links: `latex/header.tex`
-   - **Do not invent** technologies, experiences, or claims not present in these files or highlighted in ***bold italic*** in the job description.
+   - **Do not invent** technologies, experiences, or claims not present in the resume.
 3. **Target Files to Update**:
    - `latex/header.tex` (bottom footer company text)
    - `latex/cv/1-summary.tex` (summary statement)
@@ -62,7 +62,7 @@ Use this skill to tailor the LaTeX resume for a target job posting by updating f
 - For each category (`Prog. Languages`, `Technologies`, `Libraries`, `Cloud`):
   1. **Always show**: Retain all items specified in `% Awalws show` / `% Always show` comments inside that category.
   2. **Optional selections**: Include relevant items listed under `% Optional` that match the job description.
-  3. **Highlighted additions**: You may ONLY add technologies from `JOB_DESCRIPTION.md` if they are explicitly formatted in `***bold italic***`. Do NOT add any unhighlighted technologies from the posting.
+  3. **No invented technologies**: Do not add technologies from the job description that are not already present in the resume.
   4. **Relevance ranking**: Reorder items in each line by relevance to the target job posting (most critical first).
   5. Retain the static `Languages` line unchanged.
 

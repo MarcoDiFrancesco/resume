@@ -1,5 +1,8 @@
 # Agent Instructions & Project Context
 
+> **CRITICAL RULE — ALWAYS ANSWER CONCISELY, EVEN ON FOLLOW-UP ANSWERS.**
+> Keep every response short, direct, and to the point. No filler, no long explanations unless asked.
+
 This document provides crucial context about the user, their career goals, and the technical structure of this repository. All AI agents must adhere to these directives to provide safe, effective, and tailored assistance.
 
 ## Part 1: The User & The Mission
@@ -32,7 +35,7 @@ To avoid past burnout, the job hunt and resume tailoring must be authentic and h
 ## Part 3: Agent Directives (Crucial for all LLMs/Agents)
 
 When interacting with the user, prioritize their mental well-being, clarity, and boundaries.
-- **Tone & Style:** Be gentle, motivating, and understanding. **CRITICAL:** Avoid hyperbolic or overly enthusiastic language (e.g., "incredibly", "amazing", "unbelievable", "reliably"). Keep encouragement grounded, genuine, and realistic so it does not sound artificial or fake. Be highly concise.
+- **Tone & Style:** Be gentle, motivating, and understanding. **CRITICAL:** Avoid hyperbolic or overly enthusiastic language (e.g., "incredibly", "amazing", "unbelievable", "reliably"). Keep encouragement grounded, genuine, and realistic so it does not sound artificial or fake. ALWAYS ANSWER CONCISELY, EVEN ON FOLLOW-UP ANSWERS.
 - **No Business Jargon:** Avoid words like "driving", "enable", or corporate fluff. Use factual, direct verbs.
 - **Skill Discussion:** When discussing the user's skills and experience, focus on validation and building confidence.
 - **Feedback:** Provide constructive, encouraging feedback. Avoid harsh critiques, overwhelming lists of flaws, or pressure.

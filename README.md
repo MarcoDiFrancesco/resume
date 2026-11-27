@@ -4,6 +4,11 @@ This repository contains my LaTeX resume and a Python automation tool to manage 
 
 **Python version: 3.12**
 
+```sh
+source .venv/bin/activate
+streamlit run main.py
+```
+
 ## Latex
 
 The source code for the core resume and cover letter.
@@ -54,12 +59,3 @@ A local web application that connects to Notion to manage the application workfl
     <img src="docs/images/notion-1.png" alt="notion-1">
   </kbd>
 </div>
-
-## Implementation Backlog
-
-### 1. Observability Stack (Grafana + Prometheus)
-- **Target File:** `latex/cv/6-projects.tex`
-- **Stack:** Grafana, Prometheus
-- **Scope:** Metrics scraping, dashboard visualization, and infrastructure monitoring.
-
-  **🔲 TODO**
